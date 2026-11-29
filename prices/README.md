@@ -64,14 +64,14 @@ headline = cpi[(cpi.state == "All India") & (cpi.subgroup == "General-Overall")]
 
 ## How to cite
 
-Know More India, *Prices and production*, version 2026-11-26, https://github.com/knowmoreindia/open-data/tree/main/prices. Licensed CC BY 4.0.
+Know More India, *Prices and production*, version 2026-11-29, https://github.com/knowmoreindia/open-data/tree/main/prices. Licensed CC BY 4.0.
 
 ```bibtex
 @misc{knowmoreindia_prices,
   author = {{Know More India}},
   title = {Prices and production},
   year = {2026},
-  version = {2026-11-26},
+  version = {2026-11-29},
   howpublished = {\url{https://github.com/knowmoreindia/open-data/tree/main/prices}}
 }
 ```
