@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-04: financial years 2018-2019 to 2026-2027, latest month 2026-04, 743 districts, 69,407 district-months
 - 2026-12-03: financial years 2018-2019 to 2026-2027, latest month 2026-04, 743 districts, 69,407 district-months
 - 2026-12-02: financial years 2018-2019 to 2026-2027, latest month 2026-04, 743 districts, 69,407 district-months
 - 2026-12-01: financial years 2018-2019 to 2026-2027, latest month 2026-04, 743 districts, 69,407 district-months
