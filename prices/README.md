@@ -16,7 +16,7 @@ Latest month: 2026-10.
 | cpi-2024-back-series | 432 | 2013-01 to 2024-12 | `data/cpi_2024_back_series.csv` |
 | wpi-2011-12 | 1,46,861 | 2012-04 to 2026-04 | `data/wpi_2011_12/` (15 files) |
 | wpi-2022-23 | 48,891 | 2023-04 to 2026-10 | `data/wpi_2022_23/` (4 files) |
-| iip-monthly | 17,196 | 1994-04 to 2026-09 | `data/iip_monthly/` (33 files) |
+| iip-monthly | 17,239 | 1994-04 to 2026-10 | `data/iip_monthly/` (33 files) |
 | iip-annual | 1,405 | 1994-95 to 2025-26 | `data/iip_annual.csv` |
 
 ## Spreadsheet-friendly files
@@ -40,7 +40,7 @@ Each table is in `data/` as CSV, one file per calendar year where it is large.
 | `cpi_2024_back_series` | Headline consumer prices on base 2024, linked back to earlier years | 2013-01 to 2024-12 | 432 |
 | `wpi_2011_12` | Wholesale prices (base 2011-12), by group down to each item | 2012-04 to 2026-04 | 1,46,861 |
 | `wpi_2022_23` | Wholesale prices on the new base 2022-23, by group down to each item | 2023-04 to 2026-10 | 48,891 |
-| `iip_monthly` | Industrial production each month, by sector, use and industry | 1994-04 to 2026-09 | 17,196 |
+| `iip_monthly` | Industrial production each month, by sector, use and industry | 1994-04 to 2026-10 | 17,239 |
 | `iip_annual` | Industrial production each financial year | 1994-95 to 2025-26 | 1,405 |
 
 Columns are described in `codebook.csv` and `datapackage.json`.
@@ -64,14 +64,14 @@ headline = cpi[(cpi.state == "All India") & (cpi.subgroup == "General-Overall")]
 
 ## How to cite
 
-Know More India, *Prices and production*, version 2026-11-29, https://github.com/knowmoreindia/open-data/tree/main/prices. Licensed CC BY 4.0.
+Know More India, *Prices and production*, version 2026-12-05, https://github.com/knowmoreindia/open-data/tree/main/prices. Licensed CC BY 4.0.
 
 ```bibtex
 @misc{knowmoreindia_prices,
   author = {{Know More India}},
   title = {Prices and production},
   year = {2026},
-  version = {2026-11-29},
+  version = {2026-12-05},
   howpublished = {\url{https://github.com/knowmoreindia/open-data/tree/main/prices}}
 }
 ```
