@@ -44,14 +44,14 @@ year = pd.read_csv(f"{base}/district_month/2026-2027.csv")
 
 ## How to cite
 
-Know More India, *MGNREGA*, version 2026-12-08, https://github.com/knowmoreindia/open-data/tree/main/mgnrega. Licensed CC BY 4.0.
+Know More India, *MGNREGA*, version 2026-12-09, https://github.com/knowmoreindia/open-data/tree/main/mgnrega. Licensed CC BY 4.0.
 
 ```bibtex
 @misc{knowmoreindia_mgnrega,
   author = {{Know More India}},
   title = {MGNREGA},
   year = {2026},
-  version = {2026-12-08},
+  version = {2026-12-09},
   howpublished = {\url{https://github.com/knowmoreindia/open-data/tree/main/mgnrega}}
 }
 ```
